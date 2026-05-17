@@ -199,7 +199,7 @@ bool SnakeGame::play() {
       last_cycle = now;
       for (int i = 0; i < 2; i++) {
         if (players[i]->alive) {
-          food_was_eaten = players[i]->cycle(food, !single_player) || food_was_eaten;
+          food_was_eaten = players[i]->cycle(food, true) || food_was_eaten;
           if (food_was_eaten && AUDIO_ENABLED) {
             tone(AUDIO_PIN, i ? NOTE_F4 : NOTE_D5, 10);
           }
