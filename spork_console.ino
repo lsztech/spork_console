@@ -5,6 +5,7 @@
 #include "life.h"
 #include "dice_game.h"
 #include "chess.h"
+#include "space_invaders.h"
 
 SporkConsole console = SporkConsole();
 
@@ -20,6 +21,7 @@ void loop() {
     Life::menuOption(),
     DiceGame::menuOption(),
     Chess::menuOption(),
+    SpaceInvaders::menuOption(),
   };
 
   console.run(menuOptions, sizeof(menuOptions) / sizeof(*menuOptions));
